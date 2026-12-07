@@ -5,7 +5,13 @@ template: splash
 hero:
   title: "الصحيفة السجادية الكاملة من أدعیة الإمام زین العابدین عليه السلام"
   tagline: "91 فصلاً · 332 صفحة طباعية · 16 حاشية"
-
+  actions:
+    - text: تنزيل EPUB
+      link: https://github.com/OpenShiaLib/al-sahifa-al-sajjadiya/releases/latest/download/al-sahifa-al-sajjadiya-ar.epub
+      icon: download
+    - text: تنزيل PDF
+      link: https://github.com/OpenShiaLib/al-sahifa-al-sajjadiya/releases/latest/download/al-sahifa-al-sajjadiya-ar.pdf
+      icon: download
 ---
 
 هذا النص يُنشر مجردًا كمرجعٍ للبحث، دون أي حكمٍ على محتواه. نشرُه لا يعني التأييدَ ولا التوصيةَ ولا دعوةً إلى الاعتقاد أو العمل.
